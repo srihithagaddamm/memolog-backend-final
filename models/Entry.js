@@ -87,6 +87,12 @@ const entrySchema = new mongoose.Schema({
   // ── RELEASE (let it go feature) ──
   isReleased: { type: Boolean, default: false },
 
+  // ── MEDIA (added for Scrapbook tutorial) ──
+  mediaUrl: { type: String, default: '' },
+  image:    { type: String, default: '' },
+  caption:  { type: String, default: '' },
+  text:     { type: String, default: '' },
+
 }, { timestamps: true });
 
 // ── COMPOUND INDEX: one entry per user per day ──
